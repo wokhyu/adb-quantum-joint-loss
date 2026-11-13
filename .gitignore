@@ -7,3 +7,4 @@ report/proposal.html
 # challenge brief is ADB material, not ours to redistribute
 ADB Quantum Innovation Challenge Brief.pdf
 submission/
+.venv/
