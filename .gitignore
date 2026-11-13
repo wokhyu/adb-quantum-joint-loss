@@ -8,3 +8,5 @@ report/proposal.html
 ADB Quantum Innovation Challenge Brief.pdf
 submission/
 .venv/
+deck/node_modules/
+deck/package-lock.json

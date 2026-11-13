@@ -1,0 +1,425 @@
+{
+ "queries_1pct_base": [
+  {
+   "target": "E[L]",
+   "best_classical": 2283.822367599222,
+   "iqae": 5724.837442136844
+  },
+  {
+   "target": "P(both pay)",
+   "best_classical": 31541.018860697106,
+   "iqae": 6918.587209172476
+  },
+  {
+   "target": "P(L>T)",
+   "best_classical": 102207.48590279421,
+   "iqae": 13706.676920707738
+  },
+  {
+   "target": "E[(L-T)+]",
+   "best_classical": 107509.78566262886,
+   "iqae": 24176.770070792416
+  },
+  {
+   "target": "P(both exhausted)",
+   "best_classical": 11303222.503908932,
+   "iqae": 228164.0815293412
+  }
+ ],
+ "bond": {
+  "chain": [
+   [
+    2,
+    10
+   ],
+   [
+    3,
+    10
+   ],
+   [
+    4,
+    10
+   ],
+   [
+    5,
+    10
+   ],
+   [
+    6,
+    10
+   ],
+   [
+    7,
+    10
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    12,
+    10
+   ],
+   [
+    15,
+    10
+   ],
+   [
+    20,
+    10
+   ],
+   [
+    30,
+    10
+   ],
+   [
+    40,
+    10
+   ],
+   [
+    50,
+    10
+   ]
+  ],
+  "regional": [
+   [
+    2,
+    10
+   ],
+   [
+    3,
+    10
+   ],
+   [
+    4,
+    30
+   ],
+   [
+    5,
+    30
+   ],
+   [
+    6,
+    30
+   ],
+   [
+    7,
+    30
+   ],
+   [
+    8,
+    30
+   ],
+   [
+    9,
+    30
+   ],
+   [
+    10,
+    30
+   ],
+   [
+    12,
+    28
+   ],
+   [
+    15,
+    28
+   ],
+   [
+    20,
+    26
+   ],
+   [
+    30,
+    20
+   ],
+   [
+    40,
+    20
+   ],
+   [
+    50,
+    18
+   ]
+  ],
+  "allpairs": [
+   [
+    2,
+    10
+   ],
+   [
+    3,
+    10
+   ],
+   [
+    4,
+    29
+   ],
+   [
+    5,
+    28
+   ],
+   [
+    6,
+    38
+   ],
+   [
+    7,
+    39
+   ],
+   [
+    8,
+    49
+   ],
+   [
+    9,
+    52
+   ],
+   [
+    10,
+    59
+   ],
+   [
+    12,
+    70
+   ]
+  ]
+ },
+ "runtime": {
+  "chain": [
+   [
+    2,
+    0.0022806000051787123
+   ],
+   [
+    3,
+    0.0038530000019818544
+   ],
+   [
+    4,
+    0.005383099996834062
+   ],
+   [
+    5,
+    0.008793699991656467
+   ],
+   [
+    6,
+    0.010383700006059371
+   ],
+   [
+    8,
+    0.01645969999663066
+   ],
+   [
+    10,
+    0.025669299997389317
+   ],
+   [
+    15,
+    0.0565199999982724
+   ],
+   [
+    20,
+    0.09387159999459982
+   ],
+   [
+    30,
+    0.21028679999290034
+   ],
+   [
+    40,
+    0.37435260000347625
+   ],
+   [
+    50,
+    0.5573469999944791
+   ]
+  ],
+  "regional": [
+   [
+    2,
+    0.0028273000061744824
+   ],
+   [
+    3,
+    0.007642299999133684
+   ],
+   [
+    4,
+    0.014060999994399026
+   ],
+   [
+    5,
+    0.025159199998597614
+   ],
+   [
+    6,
+    0.03053969999018591
+   ],
+   [
+    8,
+    0.05788730000494979
+   ],
+   [
+    10,
+    0.07109960001253057
+   ],
+   [
+    15,
+    0.12608719999843743
+   ],
+   [
+    20,
+    0.1896402999991551
+   ],
+   [
+    30,
+    0.37120569999387953
+   ],
+   [
+    40,
+    0.5673090000054799
+   ],
+   [
+    50,
+    0.8082621999928961
+   ]
+  ],
+  "allpairs": [
+   [
+    2,
+    0.0021597000013571233
+   ],
+   [
+    3,
+    0.007806399997207336
+   ],
+   [
+    4,
+    0.17735650000395253
+   ],
+   [
+    5,
+    2.1044999999867287
+   ],
+   [
+    6,
+    10.03322090000438
+   ],
+   [
+    7,
+    34.76909690001048
+   ],
+   [
+    8,
+    67.04030090000015
+   ],
+   [
+    9,
+    141.64742800001113
+   ],
+   [
+    10,
+    244.68390470001032
+   ],
+   [
+    12,
+    448.277496900002
+   ]
+  ]
+ },
+ "exact": {
+  "adb-base": {
+   "term_expected_principal_loss_usd": 10063513.348954108,
+   "term_joint_attachment_probability": 0.044137768730843456,
+   "term_portfolio_loss_exceedance_probability": 0.012046720907534033,
+   "term_portfolio_stop_loss_usd": 282354.698566141,
+   "term_both_bonds_exhausted_probability": 3.163304630917887e-05
+  },
+  "adb-independent": {
+   "term_expected_principal_loss_usd": 10063513.348954106,
+   "term_joint_attachment_probability": 0.027156372630856667,
+   "term_portfolio_loss_exceedance_probability": 0.007185934925690382,
+   "term_portfolio_stop_loss_usd": 171266.44543380645,
+   "term_both_bonds_exhausted_probability": 3.923917930752887e-06
+  },
+  "adb-common-shock": {
+   "term_expected_principal_loss_usd": 10063513.348954108,
+   "term_joint_attachment_probability": 0.050525670312933146,
+   "term_portfolio_loss_exceedance_probability": 0.016066409986690615,
+   "term_portfolio_stop_loss_usd": 385043.370223468,
+   "term_both_bonds_exhausted_probability": 4.400154217606905e-05
+  },
+  "adb-rain-stress": {
+   "term_expected_principal_loss_usd": 11170505.731674109,
+   "term_joint_attachment_probability": 0.07046389659987556,
+   "term_portfolio_loss_exceedance_probability": 0.013215038883593162,
+   "term_portfolio_stop_loss_usd": 306285.79632751975,
+   "term_both_bonds_exhausted_probability": 6.924565668457718e-05
+  },
+  "adb-rain-cover": {
+   "term_expected_principal_loss_usd": 9970051.441960663,
+   "term_joint_attachment_probability": 0.044137768730843456,
+   "term_portfolio_loss_exceedance_probability": 0.006997089316821915,
+   "term_portfolio_stop_loss_usd": 170927.4611272691,
+   "term_both_bonds_exhausted_probability": 3.163304630917887e-05
+  }
+ },
+ "loader": [
+  {
+   "n": 2,
+   "structure": "chain",
+   "qubits": 41,
+   "cx_per_A": 3201,
+   "depth_per_A": 6395,
+   "components": 3,
+   "sum_bits": 7
+  },
+  {
+   "n": 5,
+   "structure": "chain",
+   "qubits": 103,
+   "cx_per_A": 10250,
+   "depth_per_A": 13350,
+   "components": 9,
+   "sum_bits": 8
+  },
+  {
+   "n": 10,
+   "structure": "chain",
+   "qubits": 205,
+   "cx_per_A": 22097,
+   "depth_per_A": 23018,
+   "components": 19,
+   "sum_bits": 9
+  },
+  {
+   "n": 20,
+   "structure": "chain",
+   "qubits": 407,
+   "cx_per_A": 45939,
+   "depth_per_A": 42621,
+   "components": 39,
+   "sum_bits": 10
+  },
+  {
+   "n": 50,
+   "structure": "chain",
+   "qubits": 1009,
+   "cx_per_A": 117761,
+   "depth_per_A": 101964,
+   "components": 99,
+   "sum_bits": 11
+  }
+ ]
+}

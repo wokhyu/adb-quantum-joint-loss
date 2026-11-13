@@ -19,6 +19,7 @@ Phase 1 prototype for the ADB Quantum Innovation Challenge (Joint-Loss Modelling
 | `tests/test_all.py` | 22 regression tests. |
 | `results/` | Sample outputs: JSON data, figures and Markdown tables produced by the scripts. |
 | `report/` | Scientific proposal (Phase 1 submission), Markdown source and PDF. |
+| `deck/` | Solution presentation (`Pig4_solution_presentation.pptx` and `.pdf`), built by `deck/build_deck.js` from `deck/deck_data.json` (`python deck/extract_data.py`). |
 
 ## Environment
 
