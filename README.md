@@ -33,6 +33,22 @@ Tested on Windows 11, Python 3.11.9, AMD Ryzen laptop CPU (no GPU). Versions are
 Note: on Windows, Qiskit Aer crashes when given raw `StatePreparation`/`UCRY` gates; `src/qae.py` transpiles to a
 `cx, rz, sx, x` basis before simulation.
 
+## Hardware and simulators
+
+* Classical: Windows 11 laptop, AMD Ryzen CPU, 15 GB RAM, no GPU.
+* Quantum: noiseless simulation only. Qiskit `Statevector` for exact circuit validation and Qiskit Aer
+  (`AerSimulator`, shot-based) for end-to-end IQAE and MLAE runs. No quantum hardware was used.
+
+## Team
+
+Pig4: Quoc-Hieu Nguyen (Viet Nam), single-member team.
+
+## Disclosure of AI tools used
+
+Claude (Anthropic), used through Claude Code, assisted with code development, numerical experiments and
+drafting of the proposal. Every reported number is produced by the code in this repository and can be
+regenerated with the scripts above. The team is responsible for the methodology, results and content.
+
 ## Main findings (two-country benchmark)
 
 * The exact model is reproduced to the published precision (stop-loss to the dollar for all scenarios).

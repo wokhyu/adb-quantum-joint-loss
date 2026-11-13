@@ -106,17 +106,75 @@ All-pairs dependence behaves differently. Every country shares events with every
 - *Bond dimension blow-up in realistic dependence.* Fallback: tail-weighted DMRG-style truncation with error certificates, and tensor-network proposals for importance sampling (TN-guided IS).
 - *Loader training instability.* Fallback: exact component loader for Poisson-structured models.
 
-**Business case (to be expanded in Phase 2).** The product is a joint-tail risk engine for sovereign disaster risk finance (ADB, World Bank, regional risk pools, reinsurers and cat-bond arrangers). It prices pooled parametric covers and stress-tests trigger correlation in seconds instead of hours of simulation. The same engine applies to correlated credit defaults, operational-loss aggregation and climate-transition stress testing.
+## 7. Commercialization & Impact Considerations
 
-## 7. Team
+### 7.1 The decision problem this serves
 
-[TEAM: names, roles, quantum / ML / actuarial experience, relevant publications or projects. 1–5 members.]
+Sovereign disaster risk finance is moving from single-country instruments to pooled, multi-peril, multi-country structures. Examples are ADB's USD 160m Disaster Relief Bond for the Kyrgyz Republic and Tajikistan, and regional risk pools in the Pacific, Southeast Asia, the Caribbean and Africa. Every structuring decision in such a pool depends on the joint tail: which countries to pool, how to split each sub-limit between perils, where to set attachment and exhaustion, and how much capital investors require. Our benchmark results show how much that decision moves with dependence alone:
 
-## 8. Reproducibility and AI use
+- With the same expected loss (USD 10.06m), removing shared events lowers the probability that both countries pay from 4.41% to 2.72%. A model that ignores cross-border dependence understates joint payout probability by 38%, and joint exhaustion by a factor of eight.
+- Moving USD 10m per country from the earthquake to the precipitation sub-limit (adb-rain-cover) cuts the probability that pool losses exceed USD 80m from 1.20% to 0.70%, and the expected loss above USD 80m from USD 282k to USD 171k. This is a design lever worth pricing exactly, not by sampling.
+
+Today these numbers come from Monte Carlo runs whose error is largest exactly on these rare joint events, and each structuring iteration takes hours. An exact engine makes them instantaneous and auditable.
+
+### 7.2 Product
+
+**Joint-Tail Engine**, delivered in three layers:
+
+1. **Open-core library** (Python, GPU-ready): exact joint term-loss distributions for n-country, multi-peril parametric pools; all standard targets (expected loss, attachment, exhaustion, exceedance, stop-loss, tranche losses); scenario and dependence stress tests; reproducible reports. This is the Phase 1 prototype hardened for production.
+2. **Structuring workbench** (web application or API): interactive what-if analysis for pool composition, sub-limit split, trigger levels and tranche boundaries, with exact results in seconds and side-by-side comparison against the client's existing catastrophe model output.
+3. **Quantum module** (option value): QAE-based estimation for dependence models where tensor networks stop scaling, such as dense spatial ground-motion correlation or learned copulas. It is offered first as GPU-simulated research tooling, then as a cloud quantum service as fault-tolerant hardware matures. We do not sell a quantum advantage that our own resource estimates do not support.
+
+### 7.3 Customers and users
+
+- **Multilateral development banks and their treasuries** (ADB, World Bank, regional banks): structuring and monitoring of disaster relief bonds and contingent credit lines.
+- **Regional and sovereign risk pools**: pricing pooled covers, deciding membership and allocating premiums fairly across members.
+- **Ministries of finance in developing member countries**: understanding what a pooled or parametric product really buys, with transparent and explainable numbers.
+- **Reinsurers, insurance-linked-securities arrangers and investors**: pricing tranches and checking correlation assumptions of third-party models.
+- **Catastrophe-model vendors and rating agencies**: an exact aggregation engine plugged in behind their hazard and vulnerability modules.
+
+### 7.4 Business model and go-to-market
+
+- *Open-core licensing.* A free research licence builds credibility and adoption. A commercial licence covers enterprise features (GPU acceleration, audit trail, model-risk documentation, integration with vendor event sets).
+- *SaaS and API.* Usage-based pricing for the structuring workbench.
+- *Advisory projects.* Fixed-fee structuring and model-validation engagements for MDBs and risk pools.
+
+The path to market is: (1) a Phase 2 pilot on ADB's Central Asia bond, reproducing and extending its risk analytics; (2) extension to further ADB pools in the Pacific and Southeast Asia; (3) partnership through QAI Ventures with an insurance-linked-securities arranger or model vendor for distribution; (4) publication of the open benchmark and engine to establish the reference method.
+
+### 7.5 Development impact
+
+- **Cheaper protection.** Investors price uncertainty. Exact joint-tail figures shrink the model-uncertainty loading in risk premia, so more coverage is bought per dollar of premium.
+- **Better pool design.** Countries and perils can be combined where diversification is real, not assumed, which improves the case for regional pooling.
+- **Lower basis risk.** Trigger design can be tested against joint scenarios, so payouts arrive when losses actually occur, the core promise of parametric finance for fiscal resilience.
+- **Speed and transparency.** Structuring iterations shrink from hours to seconds, and results are exact and reproducible, which supports national ownership, capacity building and auditability.
+
+### 7.6 Other applications
+
+The same structure, rare correlated events with capped, locally aggregated payouts, appears in portfolio credit risk (correlated defaults, the closest analogue in the quantum finance literature), operational-loss aggregation, supply-chain and infrastructure outage risk, power-grid reliability, pandemic and agricultural index insurance, and climate-transition stress testing.
+
+### 7.7 Commercial risks and mitigations
+
+- *Model risk:* the Poisson component structure may not hold for every peril. Mitigation: a validation suite against client event sets, plus the quantum or sampling fallback for non-decomposable dependence.
+- *Adoption:* practitioners trust established vendors. Mitigation: integrate behind existing models rather than replacing them, and publish open benchmarks.
+- *Quantum timeline:* fault-tolerant hardware may arrive later than hoped. Mitigation: the commercial value is carried by the classical tensor-network engine, and the quantum module is a roadmap, not a dependency.
+
+## 8. Team
+
+**Pig4** is a single-member team.
+
+**Quoc-Hieu Nguyen** (Viet Nam), student, team lead and sole member, designed and implemented the complete Phase 1 prototype:
+- the exact reference model and the four classical baselines;
+- the quantum amplitude estimation circuits, their validation and the Qiskit Aer experiments;
+- the tensor-network engine with tail-weighted compression;
+- the resource estimates and this proposal.
+
+For Phase 2 the team intends to engage the challenge mentors and the QAI Ventures sandbox for catastrophe-modelling domain review and GPU deployment.
+
+## 9. Reproducibility and AI use
 
 All code, tests and figures are in the repository https://github.com/wokhyu/adb-quantum-joint-loss (kept private until the selection is announced, in line with the confidentiality rule; access is granted to the jury on request). Environment: Python 3.11.9, NumPy 2.4.6, SciPy 1.17.1, Qiskit 2.6.1, Qiskit Aer 0.18.0, Matplotlib 3.11.1; Windows 11 laptop CPU, no GPU. `python -m pytest` runs 22 regression tests in about 10 seconds. `scripts/` regenerates every table and figure in this document. All quantum results are from noiseless simulation (Aer shot-based and ideal statevector).
 
-AI use disclosure: [TO BE COMPLETED BY THE TEAM].
+**AI use disclosure.** Claude (Anthropic), used through Claude Code, assisted with code development, numerical experiments and drafting of this document. Every number reported here is produced by the code in the repository and can be regenerated with the scripts listed above. The team is responsible for the methodology, the results and the content of this submission.
 
 ## References
 
