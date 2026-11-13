@@ -1,0 +1,745 @@
+{
+ "mps": {
+  "chain": [
+   {
+    "n": 2,
+    "max_bond": 10,
+    "params": 200,
+    "dense_states": 100.0,
+    "seconds": 0.0022806000051787123,
+    "targets": {
+     "term_expected_principal_loss_usd": 10063513.34895411,
+     "term_joint_attachment_probability": 0.044137768730843616,
+     "term_portfolio_loss_exceedance_probability": 0.012046720907534022,
+     "term_portfolio_stop_loss_usd": 282354.6985661404,
+     "term_both_bonds_exhausted_probability": 3.1633046309179114e-05
+    },
+    "total_prob": 1.0
+   },
+   {
+    "n": 3,
+    "max_bond": 10,
+    "params": 1200,
+    "dense_states": 1000.0,
+    "seconds": 0.0038530000019818544,
+    "targets": {
+     "term_expected_principal_loss_usd": 15383544.214414457,
+     "term_joint_attachment_probability": 0.09586629323783946,
+     "term_portfolio_loss_exceedance_probability": 0.00916675746968798,
+     "term_portfolio_stop_loss_usd": 159402.08995609774,
+     "term_both_bonds_exhausted_probability": 1.497725333928498e-07
+    },
+    "total_prob": 0.9999999999999994
+   },
+   {
+    "n": 4,
+    "max_bond": 10,
+    "params": 2200,
+    "dense_states": 10000.0,
+    "seconds": 0.005383099996834062,
+    "targets": {
+     "term_expected_principal_loss_usd": 20127026.69790824,
+     "term_joint_attachment_probability": 0.1527901277635961,
+     "term_portfolio_loss_exceedance_probability": 0.0014164681002836674,
+     "term_portfolio_stop_loss_usd": 41539.214846726536,
+     "term_both_bonds_exhausted_probability": 1.36186849314738e-09
+    },
+    "total_prob": 1.0000000000000016
+   },
+   {
+    "n": 5,
+    "max_bond": 10,
+    "params": 3200,
+    "dense_states": 100000.0,
+    "seconds": 0.008793699991656467,
+    "targets": {
+     "term_expected_principal_loss_usd": 25447057.563368585,
+     "term_joint_attachment_probability": 0.21188777750667667,
+     "term_portfolio_loss_exceedance_probability": 0.001009572916086882,
+     "term_portfolio_stop_loss_usd": 18923.03951319633,
+     "term_both_bonds_exhausted_probability": 8.300737253467391e-12
+    },
+    "total_prob": 1.0000000000000013
+   },
+   {
+    "n": 6,
+    "max_bond": 10,
+    "params": 4200,
+    "dense_states": 1000000.0,
+    "seconds": 0.010383700006059371,
+    "targets": {
+     "term_expected_principal_loss_usd": 30190540.0468624,
+     "term_joint_attachment_probability": 0.2718741929145501,
+     "term_portfolio_loss_exceedance_probability": 0.00026817938681163243,
+     "term_portfolio_stop_loss_usd": 6118.295887641458,
+     "term_both_bonds_exhausted_probability": 6.331165063362641e-14
+    },
+    "total_prob": 1.0000000000000038
+   },
+   {
+    "n": 8,
+    "max_bond": 10,
+    "params": 6200,
+    "dense_states": 100000000.0,
+    "seconds": 0.01645969999663066,
+    "targets": {
+     "term_expected_principal_loss_usd": 40254053.39581662,
+     "term_joint_attachment_probability": 0.38799056163927975,
+     "term_portfolio_loss_exceedance_probability": 3.426550058461777e-05,
+     "term_portfolio_stop_loss_usd": 847.8017452217846,
+     "term_both_bonds_exhausted_probability": 3.0375101525202136e-18
+    },
+    "total_prob": 1.0000000000000058
+   },
+   {
+    "n": 10,
+    "max_bond": 10,
+    "params": 8200,
+    "dense_states": 10000000000.0,
+    "seconds": 0.025669299997389317,
+    "targets": {
+     "term_expected_principal_loss_usd": 50317566.74477084,
+     "term_joint_attachment_probability": 0.49417377978126464,
+     "term_portfolio_loss_exceedance_probability": 5.908837023560516e-06,
+     "term_portfolio_stop_loss_usd": 116.4998642526543,
+     "term_both_bonds_exhausted_probability": 1.4796878294078118e-22
+    },
+    "total_prob": 1.0000000000000067
+   },
+   {
+    "n": 15,
+    "max_bond": 10,
+    "params": 13200,
+    "dense_states": 1000000000000000.0,
+    "seconds": 0.0565199999982724,
+    "targets": {
+     "term_expected_principal_loss_usd": 75764624.30814111,
+     "term_joint_attachment_probability": 0.7017221850434852,
+     "term_portfolio_loss_exceedance_probability": 3.627332585520173e-08,
+     "term_portfolio_stop_loss_usd": 0.8886204486025746,
+     "term_both_bonds_exhausted_probability": 2.6716844948289434e-33
+    },
+    "total_prob": 1.000000000000027
+   },
+   {
+    "n": 20,
+    "max_bond": 10,
+    "params": 18200,
+    "dense_states": 1e+20,
+    "seconds": 0.09387159999459982,
+    "targets": {
+     "term_expected_principal_loss_usd": 100635133.48954412,
+     "term_joint_attachment_probability": 0.8329463661204708,
+     "term_portfolio_loss_exceedance_probability": 2.7534457860686183e-10,
+     "term_portfolio_stop_loss_usd": 0.006522620241195694,
+     "term_both_bonds_exhausted_probability": 4.3061365176998153e-44
+    },
+    "total_prob": 1.000000000000034
+   },
+   {
+    "n": 30,
+    "max_bond": 10,
+    "params": 28200,
+    "dense_states": 1e+30,
+    "seconds": 0.21028679999290034,
+    "targets": {
+     "term_expected_principal_loss_usd": 150952700.23432744,
+     "term_joint_attachment_probability": 0.9521338187513393,
+     "term_portfolio_loss_exceedance_probability": 1.7779155647034795e-14,
+     "term_portfolio_stop_loss_usd": 4.131784113052685e-07,
+     "term_both_bonds_exhausted_probability": 1.2692212631949448e-65
+    },
+    "total_prob": 1.0000000000001104
+   },
+   {
+    "n": 40,
+    "max_bond": 10,
+    "params": 38200,
+    "dense_states": 1e+40,
+    "seconds": 0.37435260000347625,
+    "targets": {
+     "term_expected_principal_loss_usd": 201270266.97913945,
+     "term_joint_attachment_probability": 0.987261043566985,
+     "term_portfolio_loss_exceedance_probability": 1.1548419621988226e-18,
+     "term_portfolio_stop_loss_usd": 2.7440744665669692e-11,
+     "term_both_bonds_exhausted_probability": 3.742195620771317e-87
+    },
+    "total_prob": 1.0000000000002942
+   },
+   {
+    "n": 50,
+    "max_bond": 10,
+    "params": 48200,
+    "dense_states": 1e+50,
+    "seconds": 0.5573469999944791,
+    "targets": {
+     "term_expected_principal_loss_usd": 251587833.72397318,
+     "term_joint_attachment_probability": 0.9967600692326872,
+     "term_portfolio_loss_exceedance_probability": 7.78258896278437e-23,
+     "term_portfolio_stop_loss_usd": 1.8701588472475864e-15,
+     "term_both_bonds_exhausted_probability": 1.1033648212811744e-108
+    },
+    "total_prob": 1.000000000000491
+   }
+  ],
+  "regional": [
+   {
+    "n": 2,
+    "max_bond": 10,
+    "params": 200,
+    "dense_states": 100.0,
+    "seconds": 0.0028273000061744824,
+    "targets": {
+     "term_expected_principal_loss_usd": 10063513.348954104,
+     "term_joint_attachment_probability": 0.048437969243273295,
+     "term_portfolio_loss_exceedance_probability": 0.0147576269396198,
+     "term_portfolio_stop_loss_usd": 351591.60480695206,
+     "term_both_bonds_exhausted_probability": 3.9970847213138916e-05
+    },
+    "total_prob": 0.9999999999999996
+   },
+   {
+    "n": 3,
+    "max_bond": 10,
+    "params": 1200,
+    "dense_states": 1000.0,
+    "seconds": 0.007642299999133684,
+    "targets": {
+     "term_expected_principal_loss_usd": 15383544.21441444,
+     "term_joint_attachment_probability": 0.0978323020856628,
+     "term_portfolio_loss_exceedance_probability": 0.011894536246990751,
+     "term_portfolio_stop_loss_usd": 263965.9701632474,
+     "term_both_bonds_exhausted_probability": 4.814389519098492e-07
+    },
+    "total_prob": 0.9999999999999982
+   },
+   {
+    "n": 4,
+    "max_bond": 30,
+    "params": 6200,
+    "dense_states": 10000.0,
+    "seconds": 0.014060999994399026,
+    "targets": {
+     "term_expected_principal_loss_usd": 20127026.697908197,
+     "term_joint_attachment_probability": 0.1521189205404576,
+     "term_portfolio_loss_exceedance_probability": 0.004263955295824032,
+     "term_portfolio_stop_loss_usd": 164596.18981533195,
+     "term_both_bonds_exhausted_probability": 2.2030975058476957e-08
+    },
+    "total_prob": 0.999999999999999
+   },
+   {
+    "n": 5,
+    "max_bond": 30,
+    "params": 15200,
+    "dense_states": 100000.0,
+    "seconds": 0.025159199998597614,
+    "targets": {
+     "term_expected_principal_loss_usd": 25447057.56336868,
+     "term_joint_attachment_probability": 0.20854745821923354,
+     "term_portfolio_loss_exceedance_probability": 0.004186580764639467,
+     "term_portfolio_stop_loss_usd": 169489.1342259439,
+     "term_both_bonds_exhausted_probability": 9.064841391583084e-10
+    },
+    "total_prob": 1.0000000000000004
+   },
+   {
+    "n": 6,
+    "max_bond": 30,
+    "params": 24200,
+    "dense_states": 1000000.0,
+    "seconds": 0.03053969999018591,
+    "targets": {
+     "term_expected_principal_loss_usd": 30190540.046863124,
+     "term_joint_attachment_probability": 0.2659866856735714,
+     "term_portfolio_loss_exceedance_probability": 0.0035327332842894576,
+     "term_portfolio_stop_loss_usd": 165064.1787566368,
+     "term_both_bonds_exhausted_probability": 4.945188383208153e-11
+    },
+    "total_prob": 1.0000000000000078
+   },
+   {
+    "n": 8,
+    "max_bond": 30,
+    "params": 42200,
+    "dense_states": 100000000.0,
+    "seconds": 0.05788730000494979,
+    "targets": {
+     "term_expected_principal_loss_usd": 40254053.39581667,
+     "term_joint_attachment_probability": 0.37779344328754655,
+     "term_portfolio_loss_exceedance_probability": 0.003219357844145152,
+     "term_portfolio_stop_loss_usd": 188967.53231961076,
+     "term_both_bonds_exhausted_probability": 1.690125191962488e-13
+    },
+    "total_prob": 1.0000000000000027
+   },
+   {
+    "n": 10,
+    "max_bond": 30,
+    "params": 60200,
+    "dense_states": 10000000000.0,
+    "seconds": 0.07109960001253057,
+    "targets": {
+     "term_expected_principal_loss_usd": 50317566.74477095,
+     "term_joint_attachment_probability": 0.4809565587748038,
+     "term_portfolio_loss_exceedance_probability": 0.003438209048747309,
+     "term_portfolio_stop_loss_usd": 214376.62888057248,
+     "term_both_bonds_exhausted_probability": 9.673908231109177e-16
+    },
+    "total_prob": 1.0000000000000038
+   },
+   {
+    "n": 15,
+    "max_bond": 28,
+    "params": 92040,
+    "dense_states": 1000000000000000.0,
+    "seconds": 0.12608719999843743,
+    "targets": {
+     "term_expected_principal_loss_usd": 75764624.30717744,
+     "term_joint_attachment_probability": 0.6860934169992483,
+     "term_portfolio_loss_exceedance_probability": 0.0034340905831624054,
+     "term_portfolio_stop_loss_usd": 283146.8217546247,
+     "term_both_bonds_exhausted_probability": 7.83175167748869e-21
+    },
+    "total_prob": 0.9999999999815361
+   },
+   {
+    "n": 20,
+    "max_bond": 26,
+    "params": 113560,
+    "dense_states": 1e+20,
+    "seconds": 0.1896402999991551,
+    "targets": {
+     "term_expected_principal_loss_usd": 100635135.47086318,
+     "term_joint_attachment_probability": 0.8193829379894992,
+     "term_portfolio_loss_exceedance_probability": 0.003475873859674839,
+     "term_portfolio_stop_loss_usd": 327305.3701151905,
+     "term_both_bonds_exhausted_probability": 8.127282753039973e-26
+    },
+    "total_prob": 1.000000022727628
+   },
+   {
+    "n": 30,
+    "max_bond": 20,
+    "params": 107360,
+    "dense_states": 1e+30,
+    "seconds": 0.37120569999387953,
+    "targets": {
+     "term_expected_principal_loss_usd": 7392102.709727306,
+     "term_joint_attachment_probability": 0.005982035946065732,
+     "term_portfolio_loss_exceedance_probability": 0.0035809230556746625,
+     "term_portfolio_stop_loss_usd": 424721.5040742961,
+     "term_both_bonds_exhausted_probability": 4.208460094764808e-35
+    },
+    "total_prob": 0.005982035946065737
+   },
+   {
+    "n": 40,
+    "max_bond": 20,
+    "params": 147360,
+    "dense_states": 1e+40,
+    "seconds": 0.5673090000054799,
+    "targets": {
+     "term_expected_principal_loss_usd": 9856136.946276851,
+     "term_joint_attachment_probability": 0.005982035946050029,
+     "term_portfolio_loss_exceedance_probability": 0.003705950402577228,
+     "term_portfolio_stop_loss_usd": 514500.19653223956,
+     "term_both_bonds_exhausted_probability": 5.102855115900276e-44
+    },
+    "total_prob": 0.005982035946050027
+   },
+   {
+    "n": 50,
+    "max_bond": 18,
+    "params": 152080,
+    "dense_states": 1e+50,
+    "seconds": 0.8082621999928961,
+    "targets": {
+     "term_expected_principal_loss_usd": 12320171.181946324,
+     "term_joint_attachment_probability": 0.005982035945597731,
+     "term_portfolio_loss_exceedance_probability": 0.0037636893153769153,
+     "term_portfolio_stop_loss_usd": 599434.7009902466,
+     "term_both_bonds_exhausted_probability": 8.044755909333459e-53
+    },
+    "total_prob": 0.0059820359455977365
+   }
+  ],
+  "allpairs": [
+   {
+    "n": 2,
+    "max_bond": 10,
+    "params": 200,
+    "dense_states": 100.0,
+    "seconds": 0.0021597000013571233,
+    "targets": {
+     "term_expected_principal_loss_usd": 10063513.34895411,
+     "term_joint_attachment_probability": 0.044137768730843616,
+     "term_portfolio_loss_exceedance_probability": 0.012046720907534022,
+     "term_portfolio_stop_loss_usd": 282354.6985661404,
+     "term_both_bonds_exhausted_probability": 3.1633046309179114e-05
+    },
+    "total_prob": 1.0
+   },
+   {
+    "n": 3,
+    "max_bond": 10,
+    "params": 1200,
+    "dense_states": 1000.0,
+    "seconds": 0.007806399997207336,
+    "targets": {
+     "term_expected_principal_loss_usd": 15383544.214414468,
+     "term_joint_attachment_probability": 0.08986154851798421,
+     "term_portfolio_loss_exceedance_probability": 0.00868831339228176,
+     "term_portfolio_stop_loss_usd": 147568.37348632992,
+     "term_both_bonds_exhausted_probability": 1.007702332152506e-07
+    },
+    "total_prob": 1.0000000000000009
+   },
+   {
+    "n": 4,
+    "max_bond": 29,
+    "params": 6000,
+    "dense_states": 10000.0,
+    "seconds": 0.17735650000395253,
+    "targets": {
+     "term_expected_principal_loss_usd": 20127026.697908107,
+     "term_joint_attachment_probability": 0.14455813023390043,
+     "term_portfolio_loss_exceedance_probability": 0.0012048311385741222,
+     "term_portfolio_stop_loss_usd": 34559.89307282938,
+     "term_both_bonds_exhausted_probability": 4.759670588029071e-10
+    },
+    "total_prob": 1.0000000000000009
+   },
+   {
+    "n": 5,
+    "max_bond": 28,
+    "params": 13640,
+    "dense_states": 100000.0,
+    "seconds": 2.1044999999867287,
+    "targets": {
+     "term_expected_principal_loss_usd": 25447057.563368496,
+     "term_joint_attachment_probability": 0.20381063641285432,
+     "term_portfolio_loss_exceedance_probability": 0.0008558887027989892,
+     "term_portfolio_stop_loss_usd": 15106.073789954524,
+     "term_both_bonds_exhausted_probability": 2.135348092798529e-12
+    },
+    "total_prob": 1.0000000000000058
+   },
+   {
+    "n": 6,
+    "max_bond": 38,
+    "params": 28040,
+    "dense_states": 1000000.0,
+    "seconds": 10.03322090000438,
+    "targets": {
+     "term_expected_principal_loss_usd": 30190540.046862002,
+     "term_joint_attachment_probability": 0.2655329312255031,
+     "term_portfolio_loss_exceedance_probability": 0.00019679458124076182,
+     "term_portfolio_stop_loss_usd": 4449.321388325021,
+     "term_both_bonds_exhausted_probability": 9.059635286231349e-15
+    },
+    "total_prob": 0.9999999999999989
+   },
+   {
+    "n": 7,
+    "max_bond": 39,
+    "params": 43150,
+    "dense_states": 10000000.0,
+    "seconds": 34.76909690001048,
+    "targets": {
+     "term_expected_principal_loss_usd": 35510570.91232239,
+     "term_joint_attachment_probability": 0.3268651293594074,
+     "term_portfolio_loss_exceedance_probability": 6.72984653924239e-05,
+     "term_portfolio_stop_loss_usd": 1541.5505808526375,
+     "term_both_bonds_exhausted_probability": 4.28844984569617e-17
+    },
+    "total_prob": 1.0000000000000289
+   },
+   {
+    "n": 8,
+    "max_bond": 49,
+    "params": 65280,
+    "dense_states": 100000000.0,
+    "seconds": 67.04030090000015,
+    "targets": {
+     "term_expected_principal_loss_usd": 40254053.395815566,
+     "term_joint_attachment_probability": 0.38714549020809497,
+     "term_portfolio_loss_exceedance_probability": 2.3326836681124926e-05,
+     "term_portfolio_stop_loss_usd": 546.932374186983,
+     "term_both_bonds_exhausted_probability": 1.7892392994748692e-19
+    },
+    "total_prob": 1.0000000000000278
+   },
+   {
+    "n": 9,
+    "max_bond": 52,
+    "params": 94080,
+    "dense_states": 1000000000.0,
+    "seconds": 141.64742800001113,
+    "targets": {
+     "term_expected_principal_loss_usd": 45574084.26127531,
+     "term_joint_attachment_probability": 0.4445421832553281,
+     "term_portfolio_loss_exceedance_probability": 8.417924392123771e-06,
+     "term_portfolio_stop_loss_usd": 189.97861977487617,
+     "term_both_bonds_exhausted_probability": 8.555813655125371e-22
+    },
+    "total_prob": 1.0000000000000406
+   },
+   {
+    "n": 10,
+    "max_bond": 59,
+    "params": 130720,
+    "dense_states": 10000000000.0,
+    "seconds": 244.68390470001032,
+    "targets": {
+     "term_expected_principal_loss_usd": 50317566.744770035,
+     "term_joint_attachment_probability": 0.4991746482492208,
+     "term_portfolio_loss_exceedance_probability": 3.4607168033234355e-06,
+     "term_portfolio_stop_loss_usd": 66.1090502729316,
+     "term_both_bonds_exhausted_probability": 3.5616634039149605e-24
+    },
+    "total_prob": 1.000000000000095
+   },
+   {
+    "n": 12,
+    "max_bond": 70,
+    "params": 219430,
+    "dense_states": 1000000000000.0,
+    "seconds": 448.277496900002,
+    "targets": {
+     "term_expected_principal_loss_usd": 60381080.09372211,
+     "term_joint_attachment_probability": 0.5971824903597154,
+     "term_portfolio_loss_exceedance_probability": 4.089324853855121e-07,
+     "term_portfolio_stop_loss_usd": 8.109436088039176,
+     "term_both_bonds_exhausted_probability": 7.105387361536084e-29
+    },
+    "total_prob": 1.00000000000011
+   }
+  ]
+ },
+ "dense_check": {
+  "chain": [
+   {
+    "n": 2,
+    "max_rel_err": 2.679961040909757e-15,
+    "per_target": {
+     "term_expected_principal_loss_usd": 1.8508895299716966e-16,
+     "term_joint_attachment_probability": 3.1441978620266364e-16,
+     "term_portfolio_loss_exceedance_probability": 1.5839960419279727e-15,
+     "term_portfolio_stop_loss_usd": 2.679961040909757e-15,
+     "term_both_bonds_exhausted_probability": 6.426441050100293e-16
+    },
+    "dense_seconds": 0.02055590000236407,
+    "sqrt_max_rank": {
+     "0.01": 3,
+     "0.0001": 5,
+     "1e-08": 8
+    },
+    "p_max_rank": 9
+   },
+   {
+    "n": 3,
+    "max_rel_err": 2.556137290963318e-15,
+    "per_target": {
+     "term_expected_principal_loss_usd": 3.6324109514743333e-16,
+     "term_joint_attachment_probability": 5.790476439256644e-16,
+     "term_portfolio_loss_exceedance_probability": 2.0816475508208633e-15,
+     "term_portfolio_stop_loss_usd": 2.556137290963318e-15,
+     "term_both_bonds_exhausted_probability": 1.944065236947949e-15
+    },
+    "dense_seconds": 0.050510100001702085,
+    "sqrt_max_rank": {
+     "0.01": 3,
+     "0.0001": 5,
+     "1e-08": 10
+    },
+    "p_max_rank": 9
+   },
+   {
+    "n": 4,
+    "max_rel_err": 2.8025402563936162e-15,
+    "per_target": {
+     "term_expected_principal_loss_usd": 1.2956226709801881e-15,
+     "term_joint_attachment_probability": 7.266326960227073e-16,
+     "term_portfolio_loss_exceedance_probability": 2.2962793986007355e-15,
+     "term_portfolio_stop_loss_usd": 2.8025402563936162e-15,
+     "term_both_bonds_exhausted_probability": 1.2147731102014856e-15
+    },
+    "dense_seconds": 0.10741959999722894,
+    "sqrt_max_rank": {
+     "0.01": 3,
+     "0.0001": 7,
+     "1e-08": 17
+    },
+    "p_max_rank": 9
+   },
+   {
+    "n": 5,
+    "max_rel_err": 5.2550576271860064e-15,
+    "per_target": {
+     "term_expected_principal_loss_usd": 8.78362527184564e-16,
+     "term_joint_attachment_probability": 1.309918672149663e-16,
+     "term_portfolio_loss_exceedance_probability": 3.0069805108541077e-15,
+     "term_portfolio_stop_loss_usd": 3.6527745601619164e-15,
+     "term_both_bonds_exhausted_probability": 5.2550576271860064e-15
+    },
+    "dense_seconds": 0.17754919998697005,
+    "sqrt_max_rank": {
+     "0.01": 3,
+     "0.0001": 7,
+     "1e-08": 17
+    },
+    "p_max_rank": 9
+   }
+  ],
+  "regional": [
+   {
+    "n": 2,
+    "max_rel_err": 2.3177665269794536e-15,
+    "per_target": {
+     "term_expected_principal_loss_usd": 5.552668589915091e-16,
+     "term_joint_attachment_probability": 7.162659802125009e-16,
+     "term_portfolio_loss_exceedance_probability": 1.645666255356699e-15,
+     "term_portfolio_stop_loss_usd": 2.3177665269794536e-15,
+     "term_both_bonds_exhausted_probability": 3.390602927128829e-16
+    },
+    "dense_seconds": 0.022697100008372217,
+    "sqrt_max_rank": {
+     "0.01": 3,
+     "0.0001": 5,
+     "1e-08": 9
+    },
+    "p_max_rank": 9
+   },
+   {
+    "n": 3,
+    "max_rel_err": 2.1876306565743726e-15,
+    "per_target": {
+     "term_expected_principal_loss_usd": 1.4529643805897333e-15,
+     "term_joint_attachment_probability": 1.2766753680289191e-15,
+     "term_portfolio_loss_exceedance_probability": 2.1876306565743726e-15,
+     "term_portfolio_stop_loss_usd": 1.9846078943328324e-15,
+     "term_both_bonds_exhausted_probability": 2.199222102548397e-16
+    },
+    "dense_seconds": 0.05658350000157952,
+    "sqrt_max_rank": {
+     "0.01": 3,
+     "0.0001": 5,
+     "1e-08": 10
+    },
+    "p_max_rank": 9
+   },
+   {
+    "n": 4,
+    "max_rel_err": 3.1538854394789575e-15,
+    "per_target": {
+     "term_expected_principal_loss_usd": 9.254447649858487e-16,
+     "term_joint_attachment_probability": 7.298388791352753e-16,
+     "term_portfolio_loss_exceedance_probability": 4.068343487737157e-16,
+     "term_portfolio_stop_loss_usd": 7.0727835168934615e-16,
+     "term_both_bonds_exhausted_probability": 3.1538854394789575e-15
+    },
+    "dense_seconds": 0.14133899999433197,
+    "sqrt_max_rank": {
+     "0.01": 5,
+     "0.0001": 11,
+     "1e-08": 32
+    },
+    "p_max_rank": 24
+   },
+   {
+    "n": 5,
+    "max_rel_err": 4.2588791409120885e-15,
+    "per_target": {
+     "term_expected_principal_loss_usd": 4.2454188813920576e-15,
+     "term_joint_attachment_probability": 4.2588791409120885e-15,
+     "term_portfolio_loss_exceedance_probability": 2.6932963264642285e-15,
+     "term_portfolio_stop_loss_usd": 2.5757253339263463e-15,
+     "term_both_bonds_exhausted_probability": 9.125152628937169e-16
+    },
+    "dense_seconds": 1.2376342999923509,
+    "sqrt_max_rank": {
+     "0.01": 5,
+     "0.0001": 12,
+     "1e-08": 34
+    },
+    "p_max_rank": 24
+   }
+  ],
+  "allpairs": [
+   {
+    "n": 2,
+    "max_rel_err": 2.679961040909757e-15,
+    "per_target": {
+     "term_expected_principal_loss_usd": 1.8508895299716966e-16,
+     "term_joint_attachment_probability": 3.1441978620266364e-16,
+     "term_portfolio_loss_exceedance_probability": 1.5839960419279727e-15,
+     "term_portfolio_stop_loss_usd": 2.679961040909757e-15,
+     "term_both_bonds_exhausted_probability": 6.426441050100293e-16
+    },
+    "dense_seconds": 0.018418799998471513,
+    "sqrt_max_rank": {
+     "0.01": 3,
+     "0.0001": 5,
+     "1e-08": 8
+    },
+    "p_max_rank": 9
+   },
+   {
+    "n": 3,
+    "max_rel_err": 3.5739445411313426e-14,
+    "per_target": {
+     "term_expected_principal_loss_usd": 0.0,
+     "term_joint_attachment_probability": 1.544352176953312e-16,
+     "term_portfolio_loss_exceedance_probability": 3.5739445411313426e-14,
+     "term_portfolio_stop_loss_usd": 1.636948263939922e-14,
+     "term_both_bonds_exhausted_probability": 1.0506983563352879e-15
+    },
+    "dense_seconds": 0.08396269999502692,
+    "sqrt_max_rank": {
+     "0.01": 3,
+     "0.0001": 5,
+     "1e-08": 9
+    },
+    "p_max_rank": 9
+   },
+   {
+    "n": 4,
+    "max_rel_err": 2.538195159280741e-12,
+    "per_target": {
+     "term_expected_principal_loss_usd": 4.812312777926416e-15,
+     "term_joint_attachment_probability": 8.25612332935493e-15,
+     "term_portfolio_loss_exceedance_probability": 8.062915336804847e-14,
+     "term_portfolio_stop_loss_usd": 8.716017858978482e-14,
+     "term_both_bonds_exhausted_probability": 2.538195159280741e-12
+    },
+    "dense_seconds": 0.20743840000068303,
+    "sqrt_max_rank": {
+     "0.01": 3,
+     "0.0001": 6,
+     "1e-08": 16
+    },
+    "p_max_rank": 18
+   },
+   {
+    "n": 5,
+    "max_rel_err": 5.340877004734212e-11,
+    "per_target": {
+     "term_expected_principal_loss_usd": 3.2206625996767328e-15,
+     "term_joint_attachment_probability": 2.24702206773043e-14,
+     "term_portfolio_loss_exceedance_probability": 7.220509352392668e-15,
+     "term_portfolio_stop_loss_usd": 2.516661778746805e-14,
+     "term_both_bonds_exhausted_probability": 5.340877004734212e-11
+    },
+    "dense_seconds": 0.48863669999991544,
+    "sqrt_max_rank": {
+     "0.01": 3,
+     "0.0001": 7,
+     "1e-08": 18
+    },
+    "p_max_rank": 17
+   }
+  ]
+ },
+ "sqrt_ranks": {}
+}

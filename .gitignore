@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+results/*_log.txt
+report/proposal.html
+
+# challenge brief is ADB material, not ours to redistribute
+ADB Quantum Innovation Challenge Brief.pdf
