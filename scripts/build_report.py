@@ -1,6 +1,6 @@
 """Render report/proposal.md to report/proposal.html and report/proposal.pdf (Chrome headless).
 
-Supports a small Markdown subset: #/##/### headings, paragraphs, '- ' and '1. ' lists, pipe tables,
+Supports a small Markdown subset: #/##/### headings, fenced code blocks, paragraphs, '- ', '* ' and '1. ' lists, pipe tables,
 images ![caption](path), **bold**, *italic*, `code`, [text](url), and {{include results/tables.md#Table X}}.
 """
 from __future__ import annotations
@@ -35,6 +35,8 @@ ul, ol { margin: 3pt 0 6pt 16pt; padding-left: 8pt; }
 li { margin: 1.5pt 0; }
 .box { border-left: 3px solid #12305a; background: #f5f8fc; padding: 5pt 8pt; margin: 6pt 0; }
 a { color: #1d4ed8; text-decoration: none; }
+pre.block { font-family: Consolas, monospace; font-size: 8.5pt; background: #f3f4f6; padding: 4pt 6pt;
+            white-space: pre-wrap; page-break-inside: avoid; }
 """
 
 
@@ -77,7 +79,14 @@ def convert(md: str) -> str:
         if not s:
             i += 1
             continue
-        if s.startswith("# "):
+        if s.startswith("```"):
+            i += 1
+            block = []
+            while i < len(lines) and not lines[i].strip().startswith("```"):
+                block.append(html.escape(lines[i], quote=False))
+                i += 1
+            out.append('<pre class="block">' + "\n".join(block) + "</pre>")
+        elif s.startswith("# "):
             out.append(f"<h1>{inline(s[2:])}</h1>")
         elif s.startswith("## "):
             out.append(f"<h2>{inline(s[3:])}</h2>")
@@ -103,15 +112,15 @@ def convert(md: str) -> str:
                 t += "<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>"
             out.append(t + "</table>")
             continue
-        elif re.match(r"^(- |\d+\. )", s):
+        elif re.match(r"^(- |\* |\d+\. )", s):
             ordered = bool(re.match(r"^\d+\. ", s))
             tag = "ol" if ordered else "ul"
             items = []
-            while i < len(lines) and re.match(r"^(- |\d+\. )", lines[i].strip()):
-                item = re.sub(r"^(- |\d+\. )", "", lines[i].strip())
+            while i < len(lines) and re.match(r"^(- |\* |\d+\. )", lines[i].strip()):
+                item = re.sub(r"^(- |\* |\d+\. )", "", lines[i].strip())
                 i += 1
                 while i < len(lines) and lines[i].startswith("  ") and lines[i].strip() and \
-                        not re.match(r"^(- |\d+\. )", lines[i].strip()):
+                        not re.match(r"^(- |\* |\d+\. )", lines[i].strip()):
                     item += " " + lines[i].strip()
                     i += 1
                 items.append(f"<li>{inline(item)}</li>")
@@ -120,7 +129,7 @@ def convert(md: str) -> str:
         else:
             para = [s]
             i += 1
-            while i < len(lines) and lines[i].strip() and not re.match(r"^(#|\||!\[|- |\d+\. |:::|\{\{)", lines[i].strip()):
+            while i < len(lines) and lines[i].strip() and not re.match(r"^(#|\||!\[|- |\* |\d+\. |:::|\{\{|```)", lines[i].strip()):
                 para.append(lines[i].strip())
                 i += 1
             out.append(f"<p>{inline(' '.join(para))}</p>")

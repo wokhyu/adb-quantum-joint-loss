@@ -16,6 +16,7 @@ Phase 1 prototype for the ADB Quantum Innovation Challenge (Joint-Loss Modelling
 | `scripts/aer_demo.py` | Shot-based runs of the full QAE circuits on Qiskit Aer (MLAE and IQAE). |
 | `scripts/report_tables.py` | Builds the tables used in the report from `results/`. |
 | `scripts/build_report.py` | Renders `report/proposal.md` to HTML and PDF (Chrome or Edge headless). |
+| `scripts/build_package.py` | Prints the whole repository (manifest with SHA-256, README, results, all source code) into one PDF. |
 | `tests/test_all.py` | 22 regression tests. |
 | `results/` | Sample outputs: JSON data, figures and Markdown tables produced by the scripts. |
 | `report/` | Scientific proposal (Phase 1 submission), Markdown source and PDF. |
@@ -53,6 +54,7 @@ Run every command from the repository root.
 | `python scripts/scaling.py` | MPS scaling up to 50 countries and exactness vs dense tensors; writes `results/scaling.json` and `results/fig_scaling.png` | ~15 min (all-pairs n = 10, 12 dominate) |
 | `python scripts/report_tables.py` | Builds `results/tables.md` from the JSON outputs | ~10 s |
 | `python scripts/build_report.py` | Renders `report/proposal.pdf` | ~10 s |
+| `python scripts/build_package.py` | Renders the repository as one PDF, `submission/Pig4_prototype_package.pdf` | ~15 s |
 
 Random seeds are fixed in every script, so reruns reproduce the committed results.
 
